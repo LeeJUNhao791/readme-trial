@@ -1,0 +1,1 @@
+{"version":1,"steps":[{"name":"Generate report","argv":["{python}","generate.py"],"expected_files":["reports/result.txt"]}]}
