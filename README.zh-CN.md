@@ -75,3 +75,5 @@ python -m unittest discover -s tests -v
 ## 下载预发布版
 
 [源码包、独立技能包下载说明与 EdgeEval 试用案例](docs/public-preview.md)。
+
+[四步入门实测案例：自然语言请求、固定源码与保留证据](docs/case-study.zh-CN.md)。
