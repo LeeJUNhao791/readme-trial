@@ -86,3 +86,7 @@ README Trial 在源码副本中试跑**明确声明的入门流程**，记录命
 输出会保留完整副本和日志，可能包含隐私内容，请自行审查和清理。通过只证明本次
 声明的检查成立，不代表整个 README、其他操作系统或全新机器环境都已验证。
 Windows/Linux CI 已配置；实际结果应以对应运行记录为准。
+
+## Downloadable preview
+
+See [source/skill ZIP instructions and the EdgeEval case study](docs/public-preview.md).
