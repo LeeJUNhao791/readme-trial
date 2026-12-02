@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "name": "Validate synthetic baseline",
+      "timeout_seconds": 30,
+      "expected_exit": 0,
+      "argv": [
+        "{python}",
+        "-m",
+        "edgeeval",
+        "validate",
+        "examples/baseline.json"
+      ]
+    },
+    {
+      "name": "Compare synthetic runs",
+      "timeout_seconds": 30,
+      "expected_files": [
+        "demo-comparison/report.json",
+        "demo-comparison/report.html"
+      ],
+      "expected_exit": 0,
+      "argv": [
+        "{python}",
+        "-m",
+        "edgeeval",
+        "compare",
+        "examples/baseline.json",
+        "examples/candidate.json",
+        "--out",
+        "demo-comparison"
+      ]
+    },
+    {
+      "name": "Apply documented synthetic gate",
+      "timeout_seconds": 30,
+      "expected_files": [
+        "demo-gate/report.json",
+        "demo-gate/report.html"
+      ],
+      "expected_exit": 0,
+      "argv": [
+        "{python}",
+        "-m",
+        "edgeeval",
+        "gate",
+        "examples/baseline.json",
+        "examples/candidate.json",
+        "--out",
+        "demo-gate",
+        "--max-accuracy-drop-pp",
+        "0",
+        "--max-ttft-increase-ms",
+        "0",
+        "--max-rss-increase-mib",
+        "50"
+      ]
+    }
+  ],
+  "version": 1
+}
