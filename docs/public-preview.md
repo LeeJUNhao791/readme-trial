@@ -45,8 +45,9 @@ Adjust only the source/output locations to your extracted directories. Expect
 exit 0, three passed steps and comparison/gate JSON and HTML in the retained
 workspace. For the standalone skill, use `scripts/readme_trial.py` and obtain
 the explicit contract from this source distribution. The example data remain
-synthetic. The full EdgeEval suite needs a Git checkout for packaging tests and
-is deliberately excluded from this three-step contract.
+synthetic. The full EdgeEval suite needs the complete source tree and the Git
+executable for temporary packaging-test fixtures, and is deliberately excluded
+from this three-step contract; the retained workspace need not be a Git checkout.
 
 For a deliberate failure/correction example, the source README's existing
 `examples/failing.json` and `examples/corrected.json` use separate output paths.

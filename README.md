@@ -75,3 +75,5 @@ python -m unittest discover -s tests -v
 ## Downloadable preview
 
 [Source/skill ZIP instructions and EdgeEval case study](docs/public-preview.md).
+
+[Four-step onboarding case study: natural-language request, pinned source, and retained evidence](docs/case-study.md).
