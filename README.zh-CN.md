@@ -16,6 +16,10 @@
 
 ![README Trial 失败与通过对比演示](docs/assets/readme-trial-demo.svg)
 
+![readme-trial 15 秒离线 CLI 演示：合成夹具 examples/missing-reports 上的失败合同（退出码 1）、修正后通过（退出码 0）及缺少 --trust-commands 守卫（退出码 2）](docs/assets/readme-trial-demo.gif)
+
+*编辑后的 15 秒终端回放，渲染自合成夹具（`examples/missing-reports`、`examples/failing.json`、`examples/corrected.json`）上的真实离线 CLI 输出（非沙箱或全新环境验证）。详见[脱敏完整输出](docs/assets/readme-trial-demo-transcript.txt)与[渲染脚本](docs/assets/render_demo.py)。*
+
 ## 体验可复现的失败与修正示例
 
 在仓库根目录执行，每次运行请使用源码目录之外的新输出目录：

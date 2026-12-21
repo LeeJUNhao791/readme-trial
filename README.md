@@ -16,6 +16,10 @@ Rehearse an explicitly declared onboarding workflow in a copy of a source direct
 
 ![README Trial PASS vs FAIL CLI demo](docs/assets/readme-trial-demo.svg)
 
+![15-second offline CLI replay of readme-trial running a failing contract (exit 1), corrected contract (exit 0), and missing --trust-commands guard (exit 2) on examples/missing-reports](docs/assets/readme-trial-demo.gif)
+
+*15-second edited replay of actual CLI output on synthetic fixtures (`examples/missing-reports`, `examples/failing.json`, `examples/corrected.json`; not a sandboxed or clean-machine run). See the [sanitized transcript](docs/assets/readme-trial-demo-transcript.txt) and [renderer script](docs/assets/render_demo.py).*
+
 ## Try the reproducible failure and fix
 
 From this repository root, using a new output directory outside the source for each run:
