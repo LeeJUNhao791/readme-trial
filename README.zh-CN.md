@@ -3,7 +3,7 @@
 # README Trial
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LeeJUNhao791/readme-trial/tests.yml?branch=main&label=CI)](https://github.com/LeeJUNhao791/readme-trial/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/readme-trial?include_prereleases&label=Release)](https://github.com/LeeJUNhao791/readme-trial/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/readme-trial?label=Release)](https://github.com/LeeJUNhao791/readme-trial/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 在源码副本中试跑**明确声明的入门流程**，将命令参数、退出码、原始 stdout/stderr 日志和预期文件存在性检查集中保存为本地证据。
@@ -76,7 +76,7 @@ python -m unittest discover -s tests -v
 - 变更记录：[CHANGELOG.md](CHANGELOG.md)
 - 社区与安全：[CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [LICENSE](LICENSE)
 
-## 下载预发布版
+## 下载发布版
 
 [源码包、独立技能包下载说明与 EdgeEval 试用案例](docs/public-preview.md)。
 

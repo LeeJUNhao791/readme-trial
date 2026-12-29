@@ -14,6 +14,9 @@ import sys
 import time
 
 
+__version__ = "0.1.0"
+
+
 def relative_path(value):
     if not isinstance(value, str) or not value or "\\" in value or "\0" in value:
         raise ValueError("paths must be nonempty relative paths using forward slashes")
@@ -149,6 +152,7 @@ def write_report(output, report):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", action="version", version=f"readme-trial {__version__}")
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--contract", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True, help="new evidence directory outside source; retained after execution")

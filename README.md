@@ -3,7 +3,7 @@
 # README Trial
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LeeJUNhao791/readme-trial/tests.yml?branch=main&label=CI)](https://github.com/LeeJUNhao791/readme-trial/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/readme-trial?include_prereleases&label=Release)](https://github.com/LeeJUNhao791/readme-trial/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/readme-trial?label=Release)](https://github.com/LeeJUNhao791/readme-trial/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Rehearse an explicitly declared onboarding workflow in a copy of a source directory, keeping commands, exit codes, raw stdout/stderr logs, and expected-file checks together as local evidence.
@@ -76,7 +76,7 @@ python -m unittest discover -s tests -v
 - Release history: [CHANGELOG.md](CHANGELOG.md)
 - Community & policy: [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [LICENSE](LICENSE)
 
-## Downloadable preview
+## Downloadable release
 
 [Source/skill ZIP instructions and EdgeEval case study](docs/public-preview.md).
 

@@ -1,9 +1,16 @@
 # Changelog
 
 All notable changes to README Trial are documented in this file.
-Published source previews are listed below; Unreleased entries describe newer repository changes.
+Published releases and earlier source previews are listed below; Unreleased entries describe newer repository changes.
 
 ## Unreleased
+
+## [0.1.0] - 2026-12-29
+
+- Promoted README Trial from `v0.1.0-preview.2` to stable `v0.1.0` with all non-sandbox and explicit `--trust-commands` boundaries preserved.
+- Added CLI `--version` flag (`readme-trial 0.1.0`) to `skills/readme-trial/scripts/readme_trial.py` with regression coverage in `tests/test_trial.py`.
+- Consolidated post-preview updates: 15-second offline CLI demo GIF ([docs/assets/readme-trial-demo.gif](docs/assets/readme-trial-demo.gif)), sanitized transcript ([docs/assets/readme-trial-demo-transcript.txt](docs/assets/readme-trial-demo-transcript.txt)), and dynamic host-path redaction in `docs/assets/render_demo.py`.
+- Updated Release badges to `/releases/latest` (stable) in `README.md` and `README.zh-CN.md`, updated `SECURITY.md`, and updated source/skill archive instructions in [docs/public-preview.md](docs/public-preview.md) for `v0.1.0`.
 
 ## v0.1.0-preview.2 - 2026-12-04
 

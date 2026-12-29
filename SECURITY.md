@@ -10,5 +10,5 @@ report writing. Evidence may contain private files and secrets.
 Report a vulnerability privately through the repository's Security advisories
 "Report a vulnerability" option if enabled. If it is unavailable, open an issue
 requesting a private contact without posting exploit details or sensitive data.
-There is no published response-time guarantee. Before a stable release, fixes target
+There is no published response-time guarantee. Fixes target
 the current main branch; no maintained release series is promised.

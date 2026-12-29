@@ -37,6 +37,10 @@ class TrialTests(unittest.TestCase):
     def report(self):
         return json.loads((self.output / "report.json").read_text(encoding="utf-8"))
 
+    def test_version_flag(self):
+        result = subprocess.run([sys.executable, str(CLI), "--version"], capture_output=True, text=True, timeout=15)
+        self.assertEqual((result.returncode, result.stdout.strip(), result.stderr), (0, "readme-trial 0.1.0", ""))
+
     def test_missing_reports_directory_fails_with_retained_error(self):
         result = self.run_trial([self.step("from pathlib import Path; Path('reports/result.txt').write_text('ok')")])
         self.assertEqual(result.returncode, 1, result.stderr)
